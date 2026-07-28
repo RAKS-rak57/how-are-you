@@ -1,0 +1,18 @@
+# Given data
+data <- c(200, 300, 400, 600, 1000)
+
+# 1. Min-Max Normalization (Normalize between 0 and 1)
+min_value <- 50000
+max_value <- 100000
+
+min_max_normalized <- (data - min_value) / (max_value - min_value)
+print("Min-Max Normalized Values:")
+print(min_max_normalized)
+
+# 2. Z-Score Normalization
+mean_data <- mean(data)
+std_dev_data <- sd(data)
+
+z_score_normalized <- (data - mean_data) / std_dev_data
+print("Z-Score Normalized Values:")
+print(z_score_normalized)
